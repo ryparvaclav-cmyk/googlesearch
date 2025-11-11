@@ -1,16 +1,21 @@
 <html>
 <head>
-  <title>Title</title>
+  <title>Čistá Magie</title>
   <link href="style.css" type="text/css" rel="stylesheet">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta charset="utf-8">
-  <title>Vyhledávač</title>
 </head>
 <body>
-    <h1>Vaškův Magický Vyhledávač</h1>
+    <h1><strong>Vaškův Magický Vyhledávač</strong></h1>
  <form action="https://www.google.com/search">
-            <input type="text" name="q">
-            <input type="submit" value="Google Search">
-        </form>
+      <input type="text" name="q" aria-label="Search query">
+      <input type="submit" value="Vyhledat">
+    </form>
+
+    <form action="https://www.google.com/search">
+      <input type="hidden" name="tbm" value="isch">
+      <input type="text" name="q" aria-label="Image search query">
+      <input type="submit" value="Vyhledat obrázky">
+    </form>
 </body>
 </html>
